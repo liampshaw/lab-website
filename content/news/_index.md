@@ -2,6 +2,11 @@
 title: "News"
 ---
 
+### Essay in _The Lancet_
+
+**14 December 2026**  
+An essay of Liam's on the history of pharmaceutical reform was published in _The Lancet_ (5 December). Read it [here](https://doi.org/10.1016/S0140-6736(26)02418-9) (paywalled).   
+
 ### Welcome Eliza!
 
 **16 November 2026**  
