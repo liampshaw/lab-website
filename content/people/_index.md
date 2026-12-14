@@ -23,7 +23,7 @@ If you're interested in coming to Bristol with an external fellowship, please ge
 {{< figure src="/images/Liam-Shaw-headshot-grey-shirt.jpg" width="300" >}}
 
 **Group leader**<br>
-I'm an evolutionary biologist interested in bacteria, particularly the study of antimicrobial resistance (AMR). After a PhD at UCL, I spent several years at the University of Oxford, first as a postdoc in the Modernising Medical Microbiology consortium (2018-2020) and then in the Department of Biology with aa Sir Henry Wellcome Postdoctoral Fellowship (2021-2025). I also spent time as a visiting research in Durham and Basel.  
+I'm an evolutionary biologist interested in bacteria, particularly the study of antimicrobial resistance (AMR). After a PhD at UCL, I spent several years at the University of Oxford, first as a postdoc in the Modernising Medical Microbiology consortium (2018-2020) and then in the Department of Biology with a Sir Henry Wellcome Postdoctoral Fellowship (2021-2025). I also spent time as a visiting research in Durham and Basel.  
 
 I moved to Bristol with an ERC Starting Grant in early 2026. I have interests across evolutionary microbiology – if you're interested in collaboration, get in touch!
 
