@@ -43,5 +43,5 @@ During this time I collaborated within [Paolo Ribeca](https://scholar.google.co.
 
 {{< figure src="/images/ElizaRayner.jpg" width="300" >}}
 
-**Postdoc**<br>  
+**Postdoc**<br> 
 I’m a microbiologist fascinated by the evolution of bacteria and their plasmids. After my undergraduate and MPhil at Cambridge with [Lucy Weinert](https://www.vet.cam.ac.uk/staff/dr-lucy-weinert), I went on to do my PhD at Oxford with [Craig Maclean](https://www.biology.ox.ac.uk/people/craig-maclean) about the evolutionary benefits of plasmid conjugation. I’m particularly interested in the relationship between plasmids and their hosts and the role of horizontal gene transfer in the spread of antimicrobial resistance.
